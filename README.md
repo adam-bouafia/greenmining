@@ -1,5 +1,7 @@
 # greenmining
 
+**Read online:** [adam-bouafia.github.io/greenmining](https://adam-bouafia.github.io/greenmining/)
+
 An empirical Python library for Mining Software Repositories (MSR) in Green IT research.
 
 [![PyPI](https://img.shields.io/pypi/v/greenmining)](https://pypi.org/project/greenmining/)
